@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resource Scheduler"
+  short_description: "Plan CPU/GPU resource use for local commands"
+  default_prompt: "Use $resource-scheduler to inspect this machine and plan a resource-aware command run."
